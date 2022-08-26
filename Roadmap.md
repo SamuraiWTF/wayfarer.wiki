@@ -1,10 +1,10 @@
 
 # Applications
- - [X] Ticketing System
+ - [X] Ticketing System (Node/React stack)
  - [ ] CRM
- - [ ] Intranet
- - [ ] Marketing Site
- - [ ] HR Administration App
+ - [ ] Intranet (Spring Boot/React?)
+ - [ ] Marketing Site (Python/Django)
+ - [ ] HR Administration App (Legacy app)
 
 # Vulnerabilities
  - [X] XSS
