@@ -1,6 +1,6 @@
 
 # Applications
- - [X] Ticketing System (Node/React stack)
+ - [X] [Ticketing System]( https://github.com/SamuraiWTF/wayfarer/wiki/Components#ticketing-system) (Node/React stack)
  - [ ] CRM
  - [ ] Intranet (Spring Boot/React?)
  - [ ] Marketing Site (Python/Django)
